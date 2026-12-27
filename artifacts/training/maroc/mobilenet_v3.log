@@ -1,0 +1,19 @@
+2026-12-27 21:15:10,841 | device=cuda train=10251 val=0
+2026-12-27 21:27:01,882 | device=cuda train=10251 val=1317
+2026-12-27 21:27:21,559 | mobilenet_v3 epoch 1/25 train_loss 1.2103 acc 0.6723 | val_loss 0.7217 acc 0.7752 | 20s *best
+2026-12-27 21:27:54,453 | mobilenet_v3 epoch 2/25 train_loss 0.6856 acc 0.7904 | val_loss 0.2753 acc 0.9180 | 33s *best
+2026-12-27 21:28:26,706 | mobilenet_v3 epoch 3/25 train_loss 0.2940 acc 0.9062 | val_loss 0.1843 acc 0.9431 | 32s *best
+2026-12-27 21:28:58,375 | mobilenet_v3 epoch 4/25 train_loss 0.1864 acc 0.9416 | val_loss 0.1580 acc 0.9552 | 32s *best
+2026-12-27 21:29:31,039 | mobilenet_v3 epoch 5/25 train_loss 0.1304 acc 0.9565 | val_loss 0.1172 acc 0.9674 | 33s *best
+2026-12-27 21:30:02,451 | mobilenet_v3 epoch 6/25 train_loss 0.1126 acc 0.9624 | val_loss 0.1194 acc 0.9689 | 31s
+2026-12-27 21:30:34,473 | mobilenet_v3 epoch 7/25 train_loss 0.0888 acc 0.9726 | val_loss 0.1439 acc 0.9628 | 32s
+2026-12-27 21:31:05,955 | mobilenet_v3 epoch 8/25 train_loss 0.0760 acc 0.9757 | val_loss 0.0830 acc 0.9795 | 31s *best
+2026-12-27 21:31:37,294 | mobilenet_v3 epoch 9/25 train_loss 0.0725 acc 0.9776 | val_loss 0.1301 acc 0.9666 | 31s
+2026-12-27 21:32:09,306 | mobilenet_v3 epoch 10/25 train_loss 0.0563 acc 0.9826 | val_loss 0.0879 acc 0.9749 | 32s
+2026-12-27 21:32:41,202 | mobilenet_v3 epoch 11/25 train_loss 0.0599 acc 0.9805 | val_loss 0.1170 acc 0.9711 | 32s
+2026-12-27 21:33:13,167 | mobilenet_v3 epoch 12/25 train_loss 0.0341 acc 0.9902 | val_loss 0.0722 acc 0.9810 | 32s *best
+2026-12-27 21:33:44,688 | mobilenet_v3 epoch 13/25 train_loss 0.0259 acc 0.9928 | val_loss 0.0810 acc 0.9787 | 31s
+2026-12-27 21:34:16,803 | mobilenet_v3 epoch 14/25 train_loss 0.0219 acc 0.9935 | val_loss 0.0855 acc 0.9825 | 32s
+2026-12-27 21:34:49,868 | mobilenet_v3 epoch 15/25 train_loss 0.0223 acc 0.9924 | val_loss 0.0878 acc 0.9818 | 33s
+2026-12-27 21:35:28,104 | mobilenet_v3 epoch 16/25 train_loss 0.0171 acc 0.9949 | val_loss 0.0755 acc 0.9841 | 38s
+2026-12-27 21:36:03,987 | mobilenet_v3 epoch 17/25 train_loss 0.0166 acc 0.9949 | val_loss 0.0728 acc 0.9871 | 36s

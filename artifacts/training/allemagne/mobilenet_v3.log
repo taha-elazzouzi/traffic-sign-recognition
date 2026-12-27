@@ -1,0 +1,42 @@
+2026-12-27 18:54:07,524 | device=cpu train=31380 val=7829
+2026-12-27 18:55:27,827 | mobilenet_v3 epoch 1/25 train_loss 1.1887 acc 0.6234 | val_loss 1.1093 acc 0.6422 | 80s *best
+2026-12-27 18:58:56,457 | mobilenet_v3 epoch 2/25 train_loss 0.4610 acc 0.8479 | val_loss 0.2245 acc 0.9229 | 209s *best
+2026-12-27 19:02:23,803 | mobilenet_v3 epoch 3/25 train_loss 0.1252 acc 0.9594 | val_loss 0.1535 acc 0.9499 | 207s *best
+2026-12-27 19:06:58,234 | mobilenet_v3 epoch 4/25 train_loss 0.0775 acc 0.9752 | val_loss 0.2170 acc 0.9480 | 274s
+2026-12-27 19:11:20,338 | mobilenet_v3 epoch 5/25 train_loss 0.0612 acc 0.9801 | val_loss 0.1081 acc 0.9691 | 262s *best
+2026-12-27 19:15:40,101 | mobilenet_v3 epoch 6/25 train_loss 0.0499 acc 0.9844 | val_loss 0.1067 acc 0.9673 | 260s *best
+2026-12-27 19:19:38,024 | mobilenet_v3 epoch 7/25 train_loss 0.0398 acc 0.9867 | val_loss 0.0980 acc 0.9714 | 238s *best
+2026-12-27 19:23:50,387 | mobilenet_v3 epoch 8/25 train_loss 0.0389 acc 0.9875 | val_loss 0.1022 acc 0.9729 | 252s
+2026-12-27 19:28:16,195 | mobilenet_v3 epoch 9/25 train_loss 0.0338 acc 0.9894 | val_loss 0.0952 acc 0.9739 | 266s *best
+2026-12-27 19:32:23,703 | mobilenet_v3 epoch 10/25 train_loss 0.0278 acc 0.9912 | val_loss 0.0824 acc 0.9756 | 247s *best
+2026-12-27 19:36:29,798 | mobilenet_v3 epoch 11/25 train_loss 0.0254 acc 0.9922 | val_loss 0.0890 acc 0.9738 | 246s
+2026-12-27 19:40:34,237 | mobilenet_v3 epoch 12/25 train_loss 0.0230 acc 0.9930 | val_loss 0.0706 acc 0.9797 | 244s *best
+2026-12-27 19:44:36,019 | mobilenet_v3 epoch 13/25 train_loss 0.0282 acc 0.9920 | val_loss 0.1013 acc 0.9716 | 242s
+2026-12-27 19:48:55,008 | mobilenet_v3 epoch 14/25 train_loss 0.0197 acc 0.9946 | val_loss 0.0718 acc 0.9796 | 259s
+2026-12-27 19:52:52,811 | mobilenet_v3 epoch 15/25 train_loss 0.0240 acc 0.9926 | val_loss 0.0687 acc 0.9834 | 238s *best
+2026-12-27 20:26:01,213 | device=cuda train=31380 val=7829
+2026-12-27 20:27:28,597 | mobilenet_v3 epoch 1/25 train_loss 1.1969 acc 0.6207 | val_loss 1.0806 acc 0.6550 | 87s *best
+2026-12-27 20:29:54,185 | mobilenet_v3 epoch 2/25 train_loss 0.4644 acc 0.8462 | val_loss 0.2074 acc 0.9354 | 145s *best
+2026-12-27 20:32:19,276 | mobilenet_v3 epoch 3/25 train_loss 0.1206 acc 0.9608 | val_loss 0.1653 acc 0.9526 | 145s *best
+2026-12-27 20:34:13,241 | mobilenet_v3 epoch 4/25 train_loss 0.0825 acc 0.9729 | val_loss 0.1229 acc 0.9627 | 114s *best
+2026-12-27 20:36:07,049 | mobilenet_v3 epoch 5/25 train_loss 0.0587 acc 0.9808 | val_loss 0.1125 acc 0.9649 | 114s *best
+2026-12-27 20:37:59,107 | mobilenet_v3 epoch 6/25 train_loss 0.0493 acc 0.9839 | val_loss 0.1112 acc 0.9700 | 112s *best
+2026-12-27 20:39:53,629 | mobilenet_v3 epoch 7/25 train_loss 0.0438 acc 0.9865 | val_loss 0.0889 acc 0.9742 | 114s *best
+2026-12-27 20:41:46,774 | mobilenet_v3 epoch 8/25 train_loss 0.0357 acc 0.9877 | val_loss 0.1001 acc 0.9719 | 113s
+2026-12-27 20:43:38,272 | mobilenet_v3 epoch 9/25 train_loss 0.0288 acc 0.9906 | val_loss 0.1174 acc 0.9687 | 111s
+2026-12-27 20:45:31,233 | mobilenet_v3 epoch 10/25 train_loss 0.0290 acc 0.9903 | val_loss 0.1122 acc 0.9688 | 113s
+2026-12-27 20:47:22,336 | mobilenet_v3 epoch 11/25 train_loss 0.0131 acc 0.9961 | val_loss 0.0717 acc 0.9782 | 111s *best
+2026-12-27 20:49:14,215 | mobilenet_v3 epoch 12/25 train_loss 0.0100 acc 0.9966 | val_loss 0.0940 acc 0.9748 | 112s
+2026-12-27 20:51:05,605 | mobilenet_v3 epoch 13/25 train_loss 0.0103 acc 0.9965 | val_loss 0.0723 acc 0.9819 | 111s
+2026-12-27 20:52:55,702 | mobilenet_v3 epoch 14/25 train_loss 0.0110 acc 0.9965 | val_loss 0.0772 acc 0.9794 | 110s
+2026-12-27 20:54:51,850 | mobilenet_v3 epoch 15/25 train_loss 0.0072 acc 0.9973 | val_loss 0.0663 acc 0.9817 | 116s *best
+2026-12-27 20:56:55,404 | mobilenet_v3 epoch 16/25 train_loss 0.0045 acc 0.9987 | val_loss 0.0728 acc 0.9810 | 123s
+2026-12-27 20:59:00,675 | mobilenet_v3 epoch 17/25 train_loss 0.0032 acc 0.9991 | val_loss 0.0834 acc 0.9810 | 125s
+2026-12-27 21:01:05,918 | mobilenet_v3 epoch 18/25 train_loss 0.0044 acc 0.9988 | val_loss 0.0692 acc 0.9840 | 125s
+2026-12-27 21:03:05,682 | mobilenet_v3 epoch 19/25 train_loss 0.0037 acc 0.9986 | val_loss 0.0696 acc 0.9849 | 120s
+2026-12-27 21:04:51,883 | mobilenet_v3 epoch 20/25 train_loss 0.0021 acc 0.9994 | val_loss 0.0657 acc 0.9839 | 106s *best
+2026-12-27 21:06:28,514 | mobilenet_v3 epoch 21/25 train_loss 0.0032 acc 0.9989 | val_loss 0.0726 acc 0.9821 | 97s
+2026-12-27 21:08:05,005 | mobilenet_v3 epoch 22/25 train_loss 0.0018 acc 0.9995 | val_loss 0.0787 acc 0.9825 | 96s
+2026-12-27 21:09:43,064 | mobilenet_v3 epoch 23/25 train_loss 0.0028 acc 0.9993 | val_loss 0.0852 acc 0.9802 | 98s
+2026-12-27 21:11:18,963 | mobilenet_v3 epoch 24/25 train_loss 0.0017 acc 0.9994 | val_loss 0.0773 acc 0.9819 | 96s
+2026-12-27 21:12:53,184 | mobilenet_v3 epoch 25/25 train_loss 0.0015 acc 0.9995 | val_loss 0.0749 acc 0.9821 | 94s

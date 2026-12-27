@@ -1,0 +1,16 @@
+                     precision    recall  f1-score   support
+
+Speed limit 30 km/h     0.9728    0.9944    0.9835       720
+Speed limit 50 km/h     0.9973    0.9880    0.9926       750
+Speed limit 70 km/h     0.9850    0.9924    0.9887       660
+      Priority road     1.0000    0.9870    0.9934       690
+              Yield     0.9972    0.9958    0.9965       720
+               Stop     1.0000    0.9926    0.9963       270
+           No entry     1.0000    1.0000    1.0000       360
+          Road work     0.9979    0.9917    0.9948       480
+         Ahead only     0.9949    0.9949    0.9949       390
+         Keep right     0.9986    1.0000    0.9993       690
+
+           accuracy                         0.9934      5730
+          macro avg     0.9944    0.9937    0.9940      5730
+       weighted avg     0.9935    0.9934    0.9934      5730

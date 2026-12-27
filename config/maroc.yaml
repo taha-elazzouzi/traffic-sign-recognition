@@ -1,0 +1,51 @@
+dataset: maroc
+seed: 42
+
+data:
+  raw_dir: data/raw/maroc
+  processed_dir: data/processed/maroc
+  image_size: 64
+  classes: all
+  rare_class_threshold: 50
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+augmentation:
+  rotation_degrees: 12
+  translate: 0.08
+  scale: [0.9, 1.1]
+  brightness: 0.35
+  contrast: 0.35
+  horizontal_flip_probability: 0.0
+  flip_safe_classes: []
+
+training:
+  batch_size: 32
+  epochs: 25
+  optimizer: adamw
+  weight_decay: 0.0001
+  scheduler: plateau
+  early_stopping_patience: 5
+  num_workers: 0
+  mixed_precision: true
+
+models:
+  cnn:
+    learning_rate: 0.001
+    channels: [32, 64, 128]
+    convs_per_block: 2
+    hidden_units: 256
+    dropout: 0.4
+  mobilenet_v3:
+    learning_rate: 0.0003
+    input_upscale: 96
+    pretrained: true
+    pretrained_weights: null
+    strategy: full
+    unfrozen_blocks: 4
+    freeze_epochs: 1
+    dropout: 0.2
+
+inference:
+  confidence_threshold: 0.70

@@ -1,0 +1,54 @@
+seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  image_size: 64
+  # 10 classes by default. Use "all" (or --classes all on the command line) for all 43.
+  classes: all
+  val_fraction: 0.2          # fraction of each class's physical-sign tracks held out
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+augmentation:
+  rotation_degrees: 12
+  translate: 0.08
+  scale: [0.9, 1.1]
+  brightness: 0.35
+  contrast: 0.35
+  horizontal_flip_probability: 0.0
+  # Only these class ids may ever be mirrored (their meaning survives mirroring).
+  flip_safe_classes: [11, 12, 13, 15, 17, 18, 22, 35]
+
+training:
+  batch_size: 32
+  epochs: 25
+  optimizer: adamw           # adamw | adam | sgd
+  weight_decay: 0.0001
+  scheduler: plateau         # plateau | cosine | none
+  early_stopping_patience: 5
+  num_workers: 0             # 0 is the safe choice on Windows
+  mixed_precision: true      # used only on CUDA
+
+models:
+  cnn:
+    learning_rate: 0.001
+    channels: [32, 64, 128]
+    convs_per_block: 2
+    hidden_units: 256
+    dropout: 0.4
+  mobilenet_v3:
+    learning_rate: 0.0003
+    input_upscale: 96        # 64x64 images are upsampled inside the model
+    pretrained: true
+    # null = official torchvision ImageNet weights (downloaded automatically).
+    # A path loads local weights instead (torchvision or d-li14 format).
+    pretrained_weights: null
+    strategy: full           # head | partial | full
+    unfrozen_blocks: 4       # used by "partial"
+    freeze_epochs: 1         # backbone stays frozen for these first epochs
+    dropout: 0.2
+
+inference:
+  confidence_threshold: 0.70

@@ -1,0 +1,217 @@
+{
+  "accuracy": 0.993368237347295,
+  "samples": 5730,
+  "macro_precision": 0.9943643242573093,
+  "macro_recall": 0.9936789596072206,
+  "macro_f1": 0.9939994375599976,
+  "weighted_precision": 0.9934526185474688,
+  "weighted_recall": 0.993368237347295,
+  "weighted_f1": 0.9933842779768617,
+  "per_class": {
+    "Speed limit 30 km/h": {
+      "precision": 0.9728260869565217,
+      "recall": 0.9944444444444445,
+      "f1-score": 0.9835164835164835,
+      "support": 720.0
+    },
+    "Speed limit 50 km/h": {
+      "precision": 0.9973082099596231,
+      "recall": 0.988,
+      "f1-score": 0.9926322839919625,
+      "support": 750.0
+    },
+    "Speed limit 70 km/h": {
+      "precision": 0.9849624060150376,
+      "recall": 0.9924242424242424,
+      "f1-score": 0.9886792452830189,
+      "support": 660.0
+    },
+    "Priority road": {
+      "precision": 1.0,
+      "recall": 0.9869565217391304,
+      "f1-score": 0.9934354485776805,
+      "support": 690.0
+    },
+    "Yield": {
+      "precision": 0.9972183588317107,
+      "recall": 0.9958333333333333,
+      "f1-score": 0.9965253648366922,
+      "support": 720.0
+    },
+    "Stop": {
+      "precision": 1.0,
+      "recall": 0.9925925925925926,
+      "f1-score": 0.9962825278810409,
+      "support": 270.0
+    },
+    "No entry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 360.0
+    },
+    "Road work": {
+      "precision": 0.9979035639412998,
+      "recall": 0.9916666666666667,
+      "f1-score": 0.9947753396029259,
+      "support": 480.0
+    },
+    "Ahead only": {
+      "precision": 0.9948717948717949,
+      "recall": 0.9948717948717949,
+      "f1-score": 0.9948717948717949,
+      "support": 390.0
+    },
+    "Keep right": {
+      "precision": 0.9985528219971056,
+      "recall": 1.0,
+      "f1-score": 0.999275887038378,
+      "support": 690.0
+    },
+    "accuracy": 0.993368237347295,
+    "macro avg": {
+      "precision": 0.9943643242573093,
+      "recall": 0.9936789596072206,
+      "f1-score": 0.9939994375599976,
+      "support": 5730.0
+    },
+    "weighted avg": {
+      "precision": 0.9934526185474688,
+      "recall": 0.993368237347295,
+      "f1-score": 0.9933842779768617,
+      "support": 5730.0
+    }
+  },
+  "report_text": "                     precision    recall  f1-score   support\n\nSpeed limit 30 km/h     0.9728    0.9944    0.9835       720\nSpeed limit 50 km/h     0.9973    0.9880    0.9926       750\nSpeed limit 70 km/h     0.9850    0.9924    0.9887       660\n      Priority road     1.0000    0.9870    0.9934       690\n              Yield     0.9972    0.9958    0.9965       720\n               Stop     1.0000    0.9926    0.9963       270\n           No entry     1.0000    1.0000    1.0000       360\n          Road work     0.9979    0.9917    0.9948       480\n         Ahead only     0.9949    0.9949    0.9949       390\n         Keep right     0.9986    1.0000    0.9993       690\n\n           accuracy                         0.9934      5730\n          macro avg     0.9944    0.9937    0.9940      5730\n       weighted avg     0.9935    0.9934    0.9934      5730\n",
+  "confusion_matrix": [
+    [
+      716,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      9,
+      741,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      655,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      681,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      717,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      268,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      360,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      476,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      388,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      690
+    ]
+  ],
+  "model": "cnn",
+  "best_epoch": 9,
+  "val_accuracy": 0.9976811594202899,
+  "parameters": 2387434,
+  "size_mb": 9.564787,
+  "cpu_latency_ms": 2.9288500008988194,
+  "machine": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "coverage_at_threshold": 0.993891797556719,
+  "accuracy_at_threshold": 0.9970149253731343
+}

@@ -1,0 +1,24 @@
+2026-12-26 14:41:03,666 | device=cpu train=13920 val=3450
+2026-12-26 14:44:51,504 | cnn epoch 1/25 train_loss 0.9513 acc 0.6213 | val_loss 0.4446 acc 0.8133 | 228s *best
+2026-12-26 14:44:51,532 | Paused at the time limit; continue with --resume
+2026-12-26 14:45:03,645 | device=cpu train=13920 val=3450
+2026-12-26 14:48:45,544 | cnn epoch 2/25 train_loss 0.3616 acc 0.8394 | val_loss 0.1724 acc 0.9194 | 222s *best
+2026-12-26 14:48:45,582 | Paused at the time limit; continue with --resume
+2026-12-26 14:49:14,777 | device=cpu train=13920 val=3450
+2026-12-26 14:53:06,736 | cnn epoch 3/25 train_loss 0.1571 acc 0.9432 | val_loss 0.0338 acc 0.9881 | 232s *best
+2026-12-26 14:53:06,775 | Paused at the time limit; continue with --resume
+2026-12-27 14:32:05,671 | device=cpu train=13920 val=3450
+2026-12-27 14:33:59,445 | cnn epoch 1/25 train_loss 1.0515 acc 0.5909 | val_loss 0.4056 acc 0.7991 | 114s *best
+2026-12-27 14:35:54,641 | cnn epoch 2/25 train_loss 0.4163 acc 0.8206 | val_loss 0.2174 acc 0.9241 | 115s *best
+2026-12-27 14:37:51,342 | cnn epoch 3/25 train_loss 0.1950 acc 0.9273 | val_loss 0.0374 acc 0.9864 | 117s *best
+2026-12-27 14:39:47,440 | cnn epoch 4/25 train_loss 0.1015 acc 0.9665 | val_loss 0.0168 acc 0.9942 | 116s *best
+2026-12-27 14:41:41,415 | cnn epoch 5/25 train_loss 0.0772 acc 0.9740 | val_loss 0.0118 acc 0.9959 | 114s *best
+2026-12-27 14:43:36,799 | cnn epoch 6/25 train_loss 0.0576 acc 0.9810 | val_loss 0.0155 acc 0.9948 | 115s
+2026-12-27 14:45:33,576 | cnn epoch 7/25 train_loss 0.0574 acc 0.9823 | val_loss 0.0096 acc 0.9959 | 117s *best
+2026-12-27 14:47:26,891 | cnn epoch 8/25 train_loss 0.0521 acc 0.9820 | val_loss 0.0067 acc 0.9977 | 113s *best
+2026-12-27 14:49:19,963 | cnn epoch 9/25 train_loss 0.0467 acc 0.9846 | val_loss 0.0049 acc 0.9977 | 113s *best
+2026-12-27 14:51:13,367 | cnn epoch 10/25 train_loss 0.0438 acc 0.9856 | val_loss 0.0083 acc 0.9971 | 113s
+2026-12-27 14:53:06,880 | cnn epoch 11/25 train_loss 0.0312 acc 0.9899 | val_loss 0.0114 acc 0.9962 | 113s
+2026-12-27 14:55:04,415 | cnn epoch 12/25 train_loss 0.0350 acc 0.9893 | val_loss 0.0077 acc 0.9968 | 117s
+2026-12-27 14:57:06,559 | cnn epoch 13/25 train_loss 0.0155 acc 0.9949 | val_loss 0.0137 acc 0.9974 | 122s
+2026-12-27 14:59:08,770 | cnn epoch 14/25 train_loss 0.0140 acc 0.9951 | val_loss 0.0069 acc 0.9980 | 122s

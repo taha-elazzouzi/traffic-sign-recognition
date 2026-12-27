@@ -1,0 +1,56 @@
+                                      precision    recall  f1-score   support
+
+                          Guide_Sign     0.9935    1.0000    0.9968       154
+                       bicycles-only     1.0000    1.0000    1.0000        11
+                            children     1.0000    0.9524    0.9756        21
+                          crossroads     0.8462    1.0000    0.9167        11
+                          curve-left     0.9286    0.9286    0.9286        14
+                         curve-right     1.0000    0.9545    0.9767        22
+                            distance     1.0000    1.0000    1.0000         9
+             double-curve-first-left     1.0000    0.8333    0.9091         6
+            double-curve-first-right     1.0000    1.0000    1.0000        11
+                     end-of-motorway     1.0000    1.0000    1.0000         3
+                end-of-priority-road     1.0000    1.0000    1.0000         5
+             end-of-speed-limit-zone     1.0000    1.0000    1.0000        11
+                         go-straight     1.0000    1.0000    1.0000        13
+            go-straight-or-turn-left     0.9000    1.0000    0.9474         9
+           go-straight-or-turn-right     1.0000    0.8889    0.9412         9
+                        height-limit     1.0000    0.8889    0.9412        18
+                            hospital     1.0000    0.8000    0.8889         5
+                           keep-left     0.9444    1.0000    0.9714        17
+                          keep-right     1.0000    1.0000    1.0000        43
+             maximum-speed-limit-100     0.7273    1.0000    0.8421         8
+             maximum-speed-limit-120     1.0000    0.8571    0.9231         7
+              maximum-speed-limit-20     0.8571    0.8571    0.8571         7
+              maximum-speed-limit-30     0.9677    0.9091    0.9375        33
+              maximum-speed-limit-40     0.9697    0.9697    0.9697        33
+              maximum-speed-limit-60     0.7500    0.8824    0.8108        17
+              maximum-speed-limit-80     0.7500    0.6667    0.7059        18
+                            motorway     1.0000    0.8750    0.9333         8
+                            no-entry     1.0000    1.0000    1.0000        59
+             no-heavy-goods-vehicles     0.8333    1.0000    0.9091        10
+                        no-left-turn     1.0000    0.9706    0.9851        34
+                       no-overtaking     0.9167    1.0000    0.9565        11
+                          no-parking     0.9718    0.9718    0.9718        71
+                       no-right-turn     1.0000    0.9286    0.9630        14
+                         no-stopping     0.9388    0.9787    0.9583        47
+                           no-u-turn     1.0000    1.0000    1.0000        17
+no-vehicles-carrying-dangerous-goods     1.0000    1.0000    1.0000         5
+                        one-way-left     1.0000    1.0000    1.0000         7
+                       one-way-right     1.0000    1.0000    1.0000         4
+                        other-danger     1.0000    0.8696    0.9302        23
+                             parking     1.0000    1.0000    1.0000        47
+                pedestrians-crossing     1.0000    1.0000    1.0000       131
+                    pedestrians-only     1.0000    1.0000    1.0000         8
+                           road-bump     1.0000    1.0000    1.0000        25
+                        road-narrows     1.0000    1.0000    1.0000         6
+                           roadworks     0.9565    1.0000    0.9778        22
+                          roundabout     1.0000    1.0000    1.0000        26
+               slippery-road-surface     0.9500    1.0000    0.9744        19
+                                stop     1.0000    1.0000    1.0000        61
+                     traffic-signals     1.0000    1.0000    1.0000        10
+                               yield     1.0000    1.0000    1.0000        94
+
+                            accuracy                         0.9757      1274
+                           macro avg     0.9640    0.9597    0.9600      1274
+                        weighted avg     0.9773    0.9757    0.9757      1274
